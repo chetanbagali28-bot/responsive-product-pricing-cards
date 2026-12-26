@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Compare simple, flexible plans for your growing business." />
+  <meta name="theme-color" content="#101a35" />
+  <title>Plans & Pricing | CB Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="CB Studio home">
+        <span class="brand-mark">CB</span>
+        <span class="brand-name">CB <span>STUDIO</span></span>
+      </a>
+      <span class="header-note">Simple plans. Serious growth.</span>
+    </header>
+
+    <main>
+      <section class="pricing-section" aria-labelledby="pricing-title">
+        <div class="eyebrow"><span></span> PRICING THAT MAKES SENSE</div>
+        <h1 id="pricing-title">Choose a plan that<br><span>grows with you.</span></h1>
+        <p class="intro">Everything you need to do your best work. Start small, scale when you're ready.</p>
+
+        <div class="billing-control" role="group" aria-label="Choose billing period">
+          <button class="billing-button active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+          <button class="billing-button" id="yearly" type="button" aria-pressed="false">
+            Yearly <span class="save-pill">Save 20%</span>
+          </button>
+        </div>
+
+        <div class="billing-caption" id="billing-caption" aria-live="polite">Billed monthly. Change plans any time.</div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card" data-plan="starter">
+            <div class="card-top">
+              <div class="plan-icon starter-icon" aria-hidden="true">✦</div>
+              <p class="plan-label">FOR GETTING STARTED</p>
+              <h2>Starter</h2>
+              <p class="plan-description">The essentials to bring your ideas to life.</p>
+            </div>
+            <div class="price-wrap">
+              <div class="price-line">
+                <span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span>
+              </div>
+              <span class="unit">per month</span>
+            </div>
+            <a class="plan-button button-light" href="mailto:hello@cbstudio.example?subject=Starter%20plan%20enquiry">Get started <span aria-hidden="true">↗</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">WHAT'S INCLUDED</p>
+            <ul class="features">
+              <li><span>✓</span> 1 active project</li>
+              <li><span>✓</span> Core templates</li>
+              <li><span>✓</span> Basic analytics</li>
+              <li><span>✓</span> Email support</li>
+              <li><span>✓</span> 5 GB secure storage</li>
+            </ul>
+          </article>
+
+          <article class="pricing-card popular-card" data-plan="pro">
+            <div class="ribbon">MOST POPULAR</div>
+            <div class="card-top">
+              <div class="plan-icon pro-icon" aria-hidden="true">✧</div>
+              <p class="plan-label">FOR GROWING TEAMS</p>
+              <h2>Professional</h2>
+              <p class="plan-description">More power and flexibility for bigger goals.</p>
+            </div>
+            <div class="price-wrap">
+              <div class="price-line">
+                <span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span>
+              </div>
+              <span class="unit">per month</span>
+            </div>
+            <a class="plan-button button-primary" href="mailto:hello@cbstudio.example?subject=Professional%20plan%20enquiry">Choose Professional <span aria-hidden="true">↗</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">EVERYTHING IN STARTER, PLUS</p>
+            <ul class="features">
+              <li><span>✓</span> Unlimited projects</li>
+              <li><span>✓</span> Premium templates</li>
+              <li><span>✓</span> Advanced analytics</li>
+              <li><span>✓</span> Priority support</li>
+              <li><span>✓</span> 100 GB secure storage</li>
+            </ul>
+          </article>
+
+          <article class="pricing-card" data-plan="team">
+            <div class="ribbon best-value">BEST VALUE</div>
+            <div class="card-top">
+              <div class="plan-icon team-icon" aria-hidden="true">◈</div>
+              <p class="plan-label">FOR AMBITIOUS TEAMS</p>
+              <h2>Business</h2>
+              <p class="plan-description">Advanced tools to help your team move faster.</p>
+            </div>
+            <div class="price-wrap">
+              <div class="price-line">
+                <span class="currency">₹</span><span class="price" data-monthly="1999" data-yearly="19190">1999</span>
+              </div>
+              <span class="unit">per month</span>
+            </div>
+            <a class="plan-button button-light" href="mailto:hello@cbstudio.example?subject=Business%20plan%20enquiry">Talk to us <span aria-hidden="true">↗</span></a>
+            <div class="feature-divider"></div>
+            <p class="feature-heading">EVERYTHING IN PROFESSIONAL, PLUS</p>
+            <ul class="features">
+              <li><span>✓</span> Unlimited team members</li>
+              <li><span>✓</span> Team permissions</li>
+              <li><span>✓</span> Custom reports</li>
+              <li><span>✓</span> Dedicated support</li>
+              <li><span>✓</span> 1 TB secure storage</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="pricing-footnote">All prices are illustrative and shown in INR. Yearly plans are billed once per year.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 CB Studio</span>
+      <span>Designed & built by <strong>Chetan Bagali</strong></span>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
